@@ -1,6 +1,8 @@
 import pacman
 import autograder
 
+import utils.transport
+import utils.session
 """
 run.py runs things that look like command-line arguments
 for Berkeley Python. Leave the 'python pacman.py' part
